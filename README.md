@@ -3,6 +3,8 @@
 Welcome to **AI Weekly News**, a curated archive of the latest developments in **Artificial Intelligence, open-source tools, and research projects** — updated weekly with summaries, sources, and YouTube video links.
 
 ## 📺 Latest Episode
+- **[#1 MiniMax M4, GTA 6 vs AI, Qwen4-35B & Flux 3.1 (3s Image AI) — HUGE AI NEWS](videos/2026/dec-minimax-m4-gta-6-vs-ai-qwen4-35b-flux-3-1/README.md)**  
+  _(Week of December 5, 2026)_ → [Watch on YouTube](https://youtu.be/PUzD-QYv3To)
 - **[New #1 Open-Source Video AI, GLM 5.4, realtime waifus — HUGE AI NEWS](videos/2026/nov-new-1-open-source-video-ai-glm-5-4-realtime-waifus/README.md)**  
   _(Week of November 26, 2026)_ → [Watch on YouTube](https://youtu.be/5IEKDR8TA3c)
 - **[Gemini 4 Neon vs GPT 6.2 Astra & Sol Drop! (+ 1-Min AI Video) — HUGE AI NEWS](videos/2026/nov-gemini-4-neon-gpt-6-2-astra-sol-1-min-ai-video/README.md)**  
