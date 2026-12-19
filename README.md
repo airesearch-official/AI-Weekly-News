@@ -3,6 +3,8 @@
 Welcome to **AI Weekly News**, a curated archive of the latest developments in **Artificial Intelligence, open-source tools, and research projects** — updated weekly with summaries, sources, and YouTube video links.
 
 ## 📺 Latest Episode
+- **[Gemini Helium & Titanium, OpenAI Skydive & 45s AI Video! — HUGE AI NEWS](videos/2026/dec-gemini-helium-titanium-openai-skydive-45s-ai-video/README.md)**  
+  _(Week of December 19, 2026)_ → [Watch on YouTube](https://youtu.be/wp0nqJgRd5Q)
 - **[OpenAI’s GPT-6.3 Astra, Nano Banana 3 & #1 Open Music AI — HUGE AI NEWS](videos/2026/dec-gpt-6-3-astra-nano-banana-3-open-music-ai/README.md)**  
   _(Week of December 12, 2026)_ → [Watch on YouTube](https://youtu.be/Qe_IFBl0XVA)
 - **[#1 MiniMax M4, GTA 6 vs AI, Qwen4-35B & Flux 3.1 (3s Image AI) — HUGE AI NEWS](videos/2026/dec-minimax-m4-gta-6-vs-ai-qwen4-35b-flux-3-1/README.md)**  
